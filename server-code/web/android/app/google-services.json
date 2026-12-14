@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "359125033361",
+    "project_id": "whatsapi-c065e",
+    "storage_bucket": "whatsapi-c065e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:359125033361:android:9332b3c2b2f8e93e2f7a30",
+        "android_client_info": {
+          "package_name": "com.ssfkondotty.council"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHKN7Nqi-z8axDH9Vu2YGMGEjn68f4sy0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

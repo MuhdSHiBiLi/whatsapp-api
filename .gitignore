@@ -21,3 +21,16 @@ server-running.txt
 # OS files
 .DS_Store
 Thumbs.db
+
+# Secrets & runtime DB
+firebase-service-account.json
+*.db
+*.db-shm
+*.db-wal
+
+# Android build caches & binaries
+android/.gradle/
+android/app/build/
+android/build/
+*.apk
+*.tar.gz

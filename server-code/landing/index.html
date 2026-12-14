@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SSF Kondotty Division — Sunni Students' Federation</title>
+  <meta name="description"
+    content="Official portal of SSF Kondotty Division (Sunni Students' Federation Kerala). Explore our vision, wings, media, and register for Students Council 2k26." />
+  <meta name="theme-color" content="#0B5D43" />
+  <link rel="icon" type="image/png" href="./assets/icon-192.png" />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Android Phone Only Top APK Header Banner -->
+  <div id="android-apk-header"
+    style="display:none; background:#0B5D43; color:#fff; padding:8px 14px; border-bottom:1px solid rgba(255,255,255,0.16); font-family:'Inter',sans-serif;">
+    <div
+      style="max-width:1120px; margin:0 auto; display:flex; align-items:center; justify-content:space-between; gap:10px;">
+      <span style="font-size:12px; font-weight:600; line-height:1.25;">Download APK file for your Android phone</span>
+      <div style="display:flex; align-items:center; gap:6px; flex-shrink:0;">
+        <a href="https://studentscouncil2k26.ssfkondottydivision.site/ssf-council.apk" download="ssf-council.apk"
+          style="background:#fff; color:#0B5D43; font-size:11px; font-weight:700; padding:5px 10px; border-radius:8px; text-decoration:none; white-space:nowrap;">Download</a>
+        <button type="button" onclick="document.getElementById('android-apk-header').style.display='none'"
+          aria-label="Close"
+          style="background:transparent; border:none; color:rgba(255,255,255,0.85); font-size:16px; line-height:1; cursor:pointer; padding:2px 4px;">&times;</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var isAndroid = /Android/i.test(ua);
+      var isIOS = /iPad|iPhone|iPod/.test(ua);
+      var isPhoneScreen = window.innerWidth < 768;
+      if (isAndroid && !isIOS && isPhoneScreen) {
+        var el = document.getElementById("android-apk-header");
+        if (el) el.style.display = "block";
+      }
+    })();
+  </script>
+
+  <!-- Sticky Top Navbar -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-lockup" aria-label="SSF Kondotty Division">
+        <span class="brand-ssf">SSF</span>
+        <span class="brand-division">KONDOTTY DIVISION</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About Us</a>
+        <a href="#wings">Wings</a>
+        <a href="#media">Media</a>
+        <a href="#council">Students Council 2k26</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://www.instagram.com/ssfkondottydivision/" target="_blank" rel="noopener noreferrer"
+          class="social-pill" aria-label="Instagram" title="Instagram">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="https://www.facebook.com/ssfkondottydivision/" target="_blank" rel="noopener noreferrer"
+          class="social-pill" aria-label="Facebook" title="Facebook">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z">
+            </path>
+          </svg>
+        </a>
+        <a href="https://www.youtube.com/@kondottydivision6086" target="_blank" rel="noopener noreferrer"
+          class="social-pill" aria-label="YouTube" title="YouTube">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z">
+            </path>
+          </svg>
+        </a>
+        <button type="button" class="btn btn-primary" data-modal-open="modal-registration">
+          Council 2k26
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>
+          Empowering Students Through Knowledge, Morality &amp; Service
+        </h1>
+        <p class="hero-sub">
+          Welcome to the official digital hub of <strong>SSF Kondotty Division</strong>,
+          operating under <strong>SSF Kerala</strong> (est. 1973) to nurture spiritually
+          enlightened, intellectually vibrant, and socially committed youth across
+          Kondotty.
+        </p>
+        <div class="hero-cta-row">
+          <button type="button" class="btn btn-gold" data-modal-open="modal-registration">
+            Register for Students Council 2k26 →
+          </button>
+          <button type="button" class="btn btn-ghost-light" data-modal-open="modal-schedule">
+            Programme &amp; Venue
+          </button>
+          <button type="button" class="btn btn-ghost-light" data-modal-open="modal-sectors">
+            Sectors &amp; Helpdesk
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-campaign-card">
+        <div class="jeevithamakkuka-wrap">
+          <span class="campaign-tag">Ongoing Membership Campaign</span>
+          <img src="./assets/jeevithamakkuka.webp" alt="Jeevithamakkuka — SSF Ongoing Membership Campaign" />
+        </div>
+
+        <div id="council" class="council-mini-box">
+          <div class="council-mini-top">
+            <strong style="font-size: 0.92rem;">Students Council 2k26</strong>
+            <span id="cd-status" class="pill-live">Registration Open</span>
+          </div>
+          <div id="event-meta-label" style="font-size: 0.78rem; color: var(--ink-muted);">
+            Dec 11, 2026 · 6:00 PM · Morayur
+          </div>
+          <div class="countdown-strip" aria-label="Countdown to Students Council 2k26">
+            <div class="cd-cell">
+              <span id="cd-days" class="cd-num">00</span>
+              <span class="cd-lbl">Days</span>
+            </div>
+            <div class="cd-cell">
+              <span id="cd-hours" class="cd-num">00</span>
+              <span class="cd-lbl">Hours</span>
+            </div>
+            <div class="cd-cell">
+              <span id="cd-mins" class="cd-num">00</span>
+              <span class="cd-lbl">Mins</span>
+            </div>
+            <div class="cd-cell">
+              <span id="cd-secs" class="cd-num">00</span>
+              <span class="cd-lbl">Secs</span>
+            </div>
+          </div>
+          <a href="https://studentscouncil2k26.ssfkondottydivision.site" class="btn btn-primary" style="width: 100%;">
+            Open Registration Portal →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us (Aligned with ssfkerala.org) -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About Us · SSF Kerala — Kondotty Division</span>
+        <h2>Rooted in SSF Kerala's Vision Since 1973</h2>
+        <p>
+          Established on April 29, 1973, the <strong>Sunni Students' Federation (SSF)</strong>
+          is Kerala's pioneering student movement dedicated to educational excellence,
+          moral enrichment, and community welfare under the guidance of Samastha Kerala
+          Jem-iyyathul Ulama. As a regional division, <strong>SSF Kondotty Division</strong>
+          carries forward this mission across schools, campuses, and Dars institutions
+          throughout Kondotty.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-icon">V</div>
+          <h3>Our Vision</h3>
+          <p>
+            To build a vibrant, spiritually enlightened, intellectually cultivated,
+            and morally enriched student generation that contributes to a peaceful,
+            compassionate, and just society.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">M</div>
+          <h3>Our Mission</h3>
+          <p>
+            Holistic student empowerment through academic mentoring, leadership
+            councils, cultural festivals like <em>Sahithyotsav</em>, anti-drug awareness
+            drives, and humanitarian relief via the <em>Sahachari</em> cell.
+          </p>
+        </div>
+      </div>
+
+      <div class="malayalam-quote-card">
+        <h3>Kerala State Sunni Students’ Federation – SSF</h3>
+        <p>
+          അരുതായ്മകളോട് നിവർന്നു നിന്നു പൊരുതാൻ, പുതിയ കാലത്തോട് ധിഷണാപരമായി
+          സംവദിക്കാൻ വിദ്യാർത്ഥികളെ പ്രാപ്തരാക്കുന്നു. രാഷ്ട്രനിർമ്മാണ പ്രക്രിയയിൽ
+          സൃഷ്ടിപരമായ സംഭാവനകൾ സമർപ്പിക്കാനുതകുന്ന തലമുറയെയാണ് എസ്എസ്എഫ്
+          രൂപപ്പെടുത്തുന്നത്. വിദ്യാഭ്യാസത്തിന്റെ ലക്ഷ്യം തൊഴിൽ സമ്പാദനം
+          മാത്രമെന്ന സാമ്പ്രദായികതയെ തിരുത്തെഴുതി സഹജീവി സ്നേഹത്തിന്റെയും
+          സേവനത്തിന്റെയും മൂല്യപാഠങ്ങൾ വിദ്യാർത്ഥി ബോധങ്ങളിൽ നിറച്ചു വെക്കുന്നു.
+          ആത്മീയ നിരാസത്തിന്റെ അഴുക്കുചാലിൽ വീണ് വിദ്യാർത്ഥിത്വം കെട്ടുപോവരുതെന്നാണ്
+          എസ് എസ് എഫിന്റെ വിചാരം.
+        </p>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat-box">
+          <span class="stat-val">1973</span>
+          <span class="stat-lbl">SSF Kerala Founded</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-val">7</span>
+          <span class="stat-lbl">Kondotty Division Sectors</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-val">2k26</span>
+          <span class="stat-lbl">Annual Students Council</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wings & Initiatives -->
+  <section id="wings" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Organizational Wings</span>
+        <h2>Dedicated Wings for Every Student Community</h2>
+        <p>
+          Mirroring SSF Kerala's state structure, Kondotty Division coordinates
+          specialized wings across units, sectors, and campuses.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">CW</div>
+          <h3>Campus &amp; Higher Education</h3>
+          <p>
+            Engaging college and university students through intellectual dialogues,
+            career guidance, and campus leadership communes.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">HS</div>
+          <h3>Higher Secondary Wing</h3>
+          <p>
+            Character-building programmes, study circles, and mentoring initiatives
+            tailored for school and higher secondary students.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">PS</div>
+          <h3>Profsummit</h3>
+          <p>
+            Annual professional students' conference by SSF Kerala Campus Syndicate,
+            bridging academic excellence, career guidance, and moral leadership.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">EX</div>
+          <h3>Excellency Model Exam</h3>
+          <p>
+            Flagship academic model examination and assessment empowering school
+            and higher secondary students for board and competitive excellence.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">SH</div>
+          <h3>Sahithyotsav &amp; Culture</h3>
+          <p>
+            Flagship arts and literature festival celebrating Mappilappattu, speech,
+            writing, and ethical creativity across every unit.
+          </p>
+        </div>
+        <div class="card">
+          <div class="card-icon">MP</div>
+          <h3>Media &amp; Risala Publications</h3>
+          <p>
+            Digital outreach, public awareness campaigns, and promoting flagship
+            publications including
+            <a href="https://risalaupdate.com/" target="_blank" rel="noopener noreferrer" class="card-link"><em>Risala
+                Weekly</em> (risalaupdate.com)</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Media & Social Channels -->
+  <section id="media" class="section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Media &amp; Social Connect</span>
+        <h2>SSF Kondotty Division Highlights</h2>
+        <p>
+          Watch our Sahithyotsav theme song and follow official updates across
+          Instagram, Facebook, and YouTube.
+        </p>
+      </div>
+
+      <div class="grid-2" style="align-items: start;">
+        <div class="card"
+          style="background: linear-gradient(135deg, #16181c 0%, #241316 100%); color: #ffffff; border-color: rgba(239, 68, 68, 0.35); display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem; min-height: 100%;">
+          <div style="display: flex; align-items: center; gap: 0.75rem;">
+            <span
+              style="width: 46px; height: 46px; border-radius: 14px; background: #dc2626; color: #ffffff; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814ZM9.545 15.568V8.432L15.818 12l-6.273 3.568Z">
+                </path>
+              </svg>
+            </span>
+            <div>
+              <span
+                style="font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: #fca5a5; font-weight: 700;">
+                Official YouTube Channel
+              </span>
+              <h3 style="margin: 0.1rem 0 0; color: #ffffff;">
+                SSF Kondotty Division (@kondottydivision6086)
+              </h3>
+            </div>
+          </div>
+          <p style="color: rgba(255, 255, 255, 0.78);">
+            Watch Sahithyotsav programmes, speeches, theme songs, and official
+            division conference broadcasts on our YouTube channel.
+          </p>
+          <div>
+            <a href="https://www.youtube.com/@kondottydivision6086" target="_blank" rel="noopener noreferrer"
+              class="btn" style="background: #dc2626; color: #ffffff;">
+              Visit YouTube Channel →
+            </a>
+          </div>
+        </div>
+
+        <div style="display: grid; gap: 0.9rem;">
+          <a href="https://www.instagram.com/ssfkondottydivision/" target="_blank" rel="noopener noreferrer"
+            class="social-card">
+            <div>
+              <strong>Instagram · @ssfkondottydivision</strong>
+              <p style="margin: 0.2rem 0 0; font-size: 0.84rem; color: var(--ink-muted);">
+                Reels, event posters, and live division announcements.
+              </p>
+            </div>
+            <span class="btn btn-outline">Follow →</span>
+          </a>
+
+          <a href="https://www.facebook.com/ssfkondottydivision/" target="_blank" rel="noopener noreferrer"
+            class="social-card">
+            <div>
+              <strong>Facebook · SSF Kondotty Division</strong>
+              <p style="margin: 0.2rem 0 0; font-size: 0.84rem; color: var(--ink-muted);">
+                Community updates, photo albums, and sector reports.
+              </p>
+            </div>
+            <span class="btn btn-outline">Visit →</span>
+          </a>
+
+          <a href="https://www.youtube.com/@kondottydivision6086" target="_blank" rel="noopener noreferrer"
+            class="social-card">
+            <div>
+              <strong>YouTube · @kondottydivision6086</strong>
+              <p style="margin: 0.2rem 0 0; font-size: 0.84rem; color: var(--ink-muted);">
+                Official division speeches, Sahithyotsav, and programmes.
+              </p>
+            </div>
+            <span class="btn btn-outline">Subscribe →</span>
+          </a>
+
+          <div class="card" style="background: var(--emerald-soft); border-color: rgba(11, 93, 67, 0.28);">
+            <h3>Ready for Students Council 2k26?</h3>
+            <p style="margin-bottom: 0.85rem;">
+              Division &amp; Sector delegates can verify via WhatsApp OTP and
+              download their Official Entry Pass on the council portal.
+            </p>
+            <button type="button" class="btn btn-primary" data-modal-open="modal-registration">
+              Open Registration Guide →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-lockup brand-lockup-light">
+            <span class="brand-ssf">SSF</span>
+            <span class="brand-division">KONDOTTY DIVISION</span>
+          </div>
+          <p style="margin: 0.45rem 0 0; font-size: 0.84rem; color: rgba(255,255,255,0.65);">
+            Sunni Students' Federation Kerala · Kondotty Division Committee
+          </p>
+        </div>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+          <a href="https://studentscouncil2k26.ssfkondottydivision.site" class="btn btn-gold">
+            Council 2k26 Portal
+          </a>
+          <a href="https://www.instagram.com/ssfkondottydivision/" target="_blank" rel="noopener noreferrer"
+            class="btn btn-ghost-light">
+            Instagram
+          </a>
+          <a href="https://www.facebook.com/ssfkondottydivision/" target="_blank" rel="noopener noreferrer"
+            class="btn btn-ghost-light">
+            Facebook
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 SSF Kondotty Division. All rights reserved.</span>
+        <span>ssfkondottydivision.site · studentscouncil2k26.ssfkondottydivision.site</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal 1: Registration Guide & Redirect -->
+  <div id="modal-registration" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-reg-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.15rem;">Students Council 2k26</span>
+          <h3 id="modal-reg-title">Delegate Registration &amp; Entry Pass</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close">
+          ×
+        </button>
+      </div>
+
+      <ul class="step-list">
+        <li class="step-item">
+          <span class="step-num">1</span>
+          <div>
+            <strong>Verify with WhatsApp OTP:</strong> Enter your name and 10-digit
+            WhatsApp number to receive a 6-digit verification code instantly.
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num">2</span>
+          <div>
+            <strong>Select Committee &amp; Position:</strong> Choose Division or your
+            Sector committee, role/department, unit name, and date of birth.
+          </div>
+        </li>
+        <li class="step-item">
+          <span class="step-num">3</span>
+          <div>
+            <strong>Get Your Official Entry Pass:</strong> Your JPEG Entry Pass with
+            QR Code is sent to WhatsApp and saved offline in the app for venue check-in.
+          </div>
+        </li>
+      </ul>
+
+      <div style="display: flex; flex-wrap: wrap; gap: 0.65rem;">
+        <a href="https://studentscouncil2k26.ssfkondottydivision.site" class="btn btn-primary" style="flex: 1;">
+          Proceed to Students Council 2k26 →
+        </a>
+        <button type="button" class="btn btn-outline" data-modal-close>
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal 2: Programme Schedule & Venue -->
+  <div id="modal-schedule" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-sched-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.15rem;">Programme Info</span>
+          <h3 id="modal-sched-title">Council Schedule &amp; Venue</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close">
+          ×
+        </button>
+      </div>
+
+      <div class="step-list">
+        <div class="step-item">
+          <span class="step-num">📅</span>
+          <div>
+            <strong>Date &amp; Time:</strong> <span id="modal-date-time">December 11, 2026 · 6:00 PM IST</span>
+          </div>
+        </div>
+        <div class="step-item">
+          <span class="step-num">📍</span>
+          <div>
+            <strong>Venue:</strong> <span id="modal-venue-name">Morayur</span>,
+            Kondotty Division
+          </div>
+        </div>
+        <div class="step-item">
+          <span class="step-num">📲</span>
+          <div>
+            <strong>Attendance Check-in:</strong> Please arrive 30 minutes early and
+            present your Official Entry Pass QR code at the registration desk.
+          </div>
+        </div>
+      </div>
+
+      <a href="https://studentscouncil2k26.ssfkondottydivision.site" class="btn btn-primary" style="width: 100%;">
+        Open Council Portal →
+      </a>
+    </div>
+  </div>
+
+  <!-- Modal 3: Sectors & Helpdesk -->
+  <div id="modal-sectors" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-sec-title">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="eyebrow" style="margin-bottom: 0.15rem;">Kondotty Division</span>
+          <h3 id="modal-sec-title">Sectors &amp; Delegate Helpdesk</h3>
+        </div>
+        <button type="button" class="modal-close" data-modal-close aria-label="Close">
+          ×
+        </button>
+      </div>
+
+      <p style="margin: 0; font-size: 0.88rem; color: var(--ink-muted);">
+        Delegates from the Division Committee and all 7 Kondotty Sectors can register
+        through the Council 2k26 portal:
+      </p>
+
+      <div class="sector-chips">
+        <span class="sector-chip">Puliyakkode</span>
+        <span class="sector-chip">Morayur</span>
+        <span class="sector-chip">Kuzhimanna</span>
+        <span class="sector-chip">Kondotty</span>
+        <span class="sector-chip">Karippur</span>
+        <span class="sector-chip">Nediyirupp</span>
+        <span class="sector-chip">Ozhukoor</span>
+      </div>
+
+      <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.65rem;">
+        <a href="https://studentscouncil2k26.ssfkondottydivision.site" class="btn btn-primary" style="flex: 1;">
+          Go to Registration →
+        </a>
+        <button type="button" class="btn btn-outline" data-modal-close>
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+
+</html>

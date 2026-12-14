@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# WhatsApp Web session & cache (never commit live auth!)
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Local SQLite database & WAL files (server creates its own)
+backend/data/*.db
+backend/data/*.db-wal
+backend/data/*.db-shm
+
+# Environment secrets & Firebase private key
+.env
+.env.local
+.env.*.local
+backend/firebase-service-account.json
+
+# Build outputs (build on server)
+web/dist/
+web/android/.gradle/
+web/android/build/
+web/android/app/build/
+*.apk
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

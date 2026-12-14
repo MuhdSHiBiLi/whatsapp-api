@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f7f8f5;
+  --color-surface: #ffffff;
+  --color-ink: #111c18;
+  --color-ink-muted: #52635c;
+  --color-emerald-brand: #0b5d43;
+  --color-emerald-hover: #084934;
+  --color-gold-accent: #c8963e;
+  --color-line: #e2e7e3;
+  --font-ssf: "Cooper Black", "Shrikhand", "Fraunces", Georgia, serif;
+  --font-display: "Plus Jakarta Sans", "Noto Sans Malayalam", system-ui, sans-serif;
+  --font-sans: "Inter", "Noto Sans Malayalam", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+body {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-ssf {
+  display: inline-block;
+  vertical-align: baseline;
+  width: 1.96em;
+  height: 0.72em;
+  text-indent: -9999px;
+  overflow: hidden;
+  white-space: nowrap;
+  background-color: currentColor;
+  -webkit-mask-image: url("/ssf-wordmark.png");
+  mask-image: url("/ssf-wordmark.png");
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center bottom;
+  mask-position: center bottom;
+}
+
+@keyframes otp-shake {
+
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  15%,
+  45%,
+  75% {
+    transform: translateX(-7px);
+  }
+
+  30%,
+  60%,
+  90% {
+    transform: translateX(7px);
+  }
+}
+
+.animate-otp-shake {
+  animation: otp-shake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes flip-top-flap {
+  0% {
+    transform: rotateX(0deg);
+    filter: brightness(1);
+  }
+
+  100% {
+    transform: rotateX(-90deg);
+    filter: brightness(0.45);
+  }
+}
+
+@keyframes flip-bottom-flap {
+  0% {
+    transform: rotateX(90deg);
+    filter: brightness(0.45);
+  }
+
+  100% {
+    transform: rotateX(0deg);
+    filter: brightness(1);
+  }
+}
+
+.flip-top-anim {
+  transform-origin: bottom center;
+  animation: flip-top-flap 0.16s ease-in forwards;
+}
+
+.flip-bottom-anim {
+  transform-origin: top center;
+  animation: flip-bottom-flap 0.18s cubic-bezier(0.22, 0.85, 0.36, 1) 0.16s both;
+}

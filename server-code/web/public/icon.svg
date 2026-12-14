@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0B5D43"/>
+  <rect x="36" y="36" width="440" height="440" rx="88" fill="none" stroke="#C8963E" stroke-width="10" stroke-opacity="0.6"/>
+  <text x="256" y="245" text-anchor="middle" font-family="'Cooper Black', Georgia, serif" font-weight="900" font-size="140" fill="#FFFFFF">SSF</text>
+  <text x="256" y="340" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="44" fill="#C8963E">KONDOTTY</text>
+</svg>
